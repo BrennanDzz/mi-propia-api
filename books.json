@@ -1,0 +1,91 @@
+[
+  {
+    "id": 1,
+    "titulo": "La Ilíada",
+    "autor": "Homero",
+    "año": -750,
+    "genero": "Épica",
+    "paginas": 500
+  },
+  {
+    "id": 2,
+    "titulo": "La Odisea",
+    "autor": "Homero",
+    "año": -700,
+    "genero": "Épica y aventura",
+    "paginas": 450
+  },
+  {
+    "id": 3,
+    "titulo": "agregar3",
+    "autor": "agregar3",
+    "año": 1888,
+    "genero": "agregar3",
+    "paginas": 30,
+    "anio": 30
+  },
+  {
+    "id": 4,
+    "titulo": "La metamorfosis",
+    "autor": "Franz Kafka",
+    "año": 1915,
+    "genero": "Ficción y surrealismo",
+    "paginas": 80
+  },
+  {
+    "id": 5,
+    "titulo": "El gato negro",
+    "autor": "Edgar Allan Poe",
+    "año": 1843,
+    "genero": "Terror",
+    "paginas": 25
+  },
+  {
+    "id": 6,
+    "titulo": "Frankenstein",
+    "autor": "Mary Shelley",
+    "año": 1818,
+    "genero": "Terror y ciencia ficción",
+    "paginas": 280
+  },
+  {
+    "id": 7,
+    "titulo": "Drácula",
+    "autor": "Bram Stoker",
+    "año": 1897,
+    "genero": "Terror gótico",
+    "paginas": 400
+  },
+  {
+    "id": 8,
+    "titulo": "El retrato de Dorian Gray",
+    "autor": "Oscar Wilde",
+    "año": 1890,
+    "genero": "Ficción gótica",
+    "paginas": 300
+  },
+  {
+    "id": 9,
+    "titulo": "La llamada de Cthulhu",
+    "autor": "H. P. Lovecraft",
+    "año": 1926,
+    "genero": "Terror cósmico",
+    "paginas": 35
+  },
+  {
+    "id": 10,
+    "titulo": "El corazón delator",
+    "autor": "Edgar Allan Poe",
+    "año": 1843,
+    "genero": "Terror y misterio",
+    "paginas": 20
+  },
+  {
+    "id": 11,
+    "titulo": "test",
+    "autor": "Homero",
+    "anio": 40,
+    "genero": "test",
+    "paginas": 40
+  }
+]
